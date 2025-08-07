@@ -1,0 +1,91 @@
+:root {
+    --primary-color: #2E7D32; /* Nature green */
+    --secondary-color: #FF8F00; /* Warning orange */
+    --accent-color: #1565C0; /* Trust blue */
+    --background-color: #F5F5F5; /* Light gray */
+    --text-color: #263238; /* Dark gray */
+}
+        
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+        
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: var(--secondary-color);
+}
+
+.color-swatch {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.wireframe {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.wireframe img {
+    max-width: 40%;
+    height: auto;
+}
+
+.scenario {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 0 5px 5px 0;
+}
+
+.logo-concept {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--primary-color);
+    text-align: center;
+    margin: 20px 0;
+}
+
+.logo-concept span {
+    color: var(--secondary-color);
+}
